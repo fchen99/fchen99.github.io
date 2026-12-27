@@ -1,0 +1,11 @@
+- group: Power systems
+  entries:
+    - { title: "Convex relaxations for ACOPF, part I", format: slides, date: Jun 2023, url: "https://drive.google.com/file/d/15c6zr7rQxl0TJokWHBCq31DkRMxpLoVQ/view" }
+    - { title: "Convex relaxations for ACOPF, part II", format: slides, date: Aug 2023, url: "https://drive.google.com/file/d/14nF-SICr-mi43OLiPw_sftBPsPayF9Xa/view" }
+    - { title: "Security-constrained unit commitment", format: slides, date: Mar 2024, url: "https://drive.google.com/file/d/1rkeAyofiVaYuEbpAGVaEo7-fcxIhACgU/view" }
+- group: Optimization and scheduling
+  entries:
+    - { title: "Introduction to robust optimization", format: slides, date: Jan 2023, url: "https://drive.google.com/file/d/1uiFb2wZwL6lsC_WhWhIocgfKQUOp_eOm/view" }
+    - { title: "Train timetabling problem", format: slides, date: Feb 2024, url: "https://drive.google.com/file/d/1HiKkVQmEVyGuvN8T1KMqMPP8zFQ8f7zA/view" }
+    - { title: "Classical location problems", format: slides, date: Mar 2024, url: "https://drive.google.com/file/d/1sMwhiX6CYYeE5rNy7ldMRg1jHO4juvKy/view" }
+    - { title: "Multi-robot task assignment", format: video, url: "https://drive.google.com/file/d/1LgdgUTmUp5RzMCRTEDS88_Nq6XNi9hWE/view" }

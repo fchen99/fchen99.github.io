@@ -1,0 +1,30 @@
+---
+layout: page
+title: Blog
+permalink: /blog/
+description: Notes and slides on optimization, power systems, and reinforcement learning.
+---
+<p>Notes I keep while learning, in English and Chinese, and slides from talks I have given.</p>
+<section>
+  <h2>Posts</h2>
+  <ul class="entries">
+    {% for post in site.posts %}
+    <li>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      <span class="meta">{{ post.date | date: "%b %Y" }}{% if post.lang == "zh-CN" %} · In Chinese{% endif %}</span>
+      <p>{{ post.description }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+<section>
+  <h2>Slides and reports</h2>
+  {% for g in site.data.reports %}
+  <h3>{{ g.group }}</h3>
+  <ul class="entries">
+    {% for r in g.entries %}
+    <li><a href="{{ r.url }}">{{ r.title }}</a> <span class="meta">{{ r.format | capitalize }}{% if r.date %} · {{ r.date }}{% endif %}</span></li>
+    {% endfor %}
+  </ul>
+  {% endfor %}
+</section>

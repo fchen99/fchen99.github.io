@@ -1,0 +1,84 @@
+# Newest first. type: journal | conference | preprint
+# featured: true puts a paper on the homepage (with its summary).
+- title: "Bi-Level Transmission and Distribution Coordination for Extreme-Event Resilience With VER/DER Integration and Network Reconfiguration"
+  authors: "Moses Amoasi Acquah, Zongjie Wang, Feng Chen"
+  venue: Research Square
+  details: preprint
+  year: 2026
+  type: preprint
+  doi: 10.21203/rs.3.rs-11252204/v1
+
+- title: "Climate-Informed, Risk Assessment and Optimal Vegetation Management for Enhancing Power Grid Resilience"
+  authors: "Moses Acquah, Feng Chen, Zongjie Wang, Anna Scaglione"
+  venue: IEEE Power & Energy Society General Meeting (PESGM)
+  year: 2026
+  type: conference
+  doi: 10.1109/pesgm58988.2026.11693082
+
+- title: "Decentralized Optimization for Effective Coordination of Transmission and Distribution Systems with Dynamic DER Aggregation"
+  authors: "Niranjan Raghunathan, Zongjie Wang, Feng Chen, Bing Yan"
+  venue: Scientific Reports
+  year: 2026
+  type: journal
+  doi: 10.1038/s41598-026-39014-4
+  featured: true
+  summary: "Aggregates DER market offers into networks of virtual power plants so transmission and distribution operators can coordinate dispatch, tested on systems of up to 300 buses."
+
+- title: "Enhancing Grid Resilience Through Pre-positioning and Private Resource Incentives"
+  authors: "Feng Chen, Zongjie Wang"
+  venue: North American Power Symposium (NAPS)
+  details: pp. 1–6
+  year: 2025
+  type: conference
+  doi: 10.1109/naps66256.2025.11272401
+
+- title: "Enhancing Grid Resilience Through Stochastic Planning of EV Charging Station Networks"
+  authors: "Feng Chen, Zongjie Wang"
+  venue: IEEE Power & Energy Society General Meeting (PESGM)
+  details: pp. 1–5
+  year: 2025
+  type: conference
+  doi: 10.1109/pesgm52009.2025.11225790
+  featured: true
+  summary: "Plans charging stations with outages in mind, so that parked EVs can discharge to restore load after extreme events."
+
+- title: "Analyzing Socioeconomic Impacts on Energy Resource Allocation: A Demographic Assessment Framework"
+  authors: "Umar Salman, Zongjie Wang, Feng Chen, Moses Acquah"
+  venue: IEEE PowerTech
+  year: 2025
+  type: conference
+  doi: 10.1109/powertech59965.2025.11180341
+
+- title: "Risk-Aware Vulnerability Assessment: Mesh-View Grid Mapping for Distribution System Resilience"
+  authors: "Umar Salman, Zongjie Wang, Feng Chen, Moses Acquah, Daniel Stevens"
+  venue: IEEE PowerTech
+  year: 2025
+  type: conference
+  doi: 10.1109/powertech59965.2025.11180691
+
+- title: "Robust Planning of Electric Vehicle Charging Stations Considering Demand Uncertainty and Facility Failures"
+  authors: "Feng Chen, Yang Peng, Bing Han, Shaofeng Lu, Fei Xue, Gan Li"
+  venue: IEEE Transactions on Transportation Electrification
+  details: "vol. 10, no. 3, pp. 7551–7564"
+  year: 2024
+  type: journal
+  doi: 10.1109/tte.2023.3332329
+  featured: true
+  summary: "A robust model for siting charging stations when demand is uncertain and stations themselves can fail."
+
+- title: "A Spatio-Temporal Simulation Model for Electric Vehicle Charging Demands Considering User and Battery Behaviors"
+  authors: "Feng Chen, Shaofeng Lu, Yiwen Huang, Bing Han"
+  venue: Annual Conference of the IEEE Industrial Electronics Society (IECON)
+  details: pp. 1–6
+  year: 2023
+  type: conference
+  doi: 10.1109/iecon51785.2023.10311941
+  code: https://github.com/fengchen1999/Charging_demand_simulation_STEP-TV
+
+- title: "Multistage and Dynamic Layout Optimization for Electric Vehicle Charging Stations Based on the Behavior Analysis of Travelers"
+  authors: "Feng Chen, Minling Feng, Bing Han, Shaofeng Lu"
+  venue: World Electric Vehicle Journal
+  details: "vol. 12, no. 4, art. 243"
+  year: 2021
+  type: journal
+  doi: 10.3390/wevj12040243

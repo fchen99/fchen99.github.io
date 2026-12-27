@@ -1,0 +1,39 @@
+# Site-wide settings. Edit here; pages pick the values up automatically.
+title: Feng Chen
+description: >-
+  Feng Chen, Ph.D. student in Electrical Engineering at Colorado State University.
+  Optimization and machine learning for power systems, electric vehicles, and electricity markets.
+url: "https://fchen99.github.io"
+baseurl: ""
+lang: en
+
+author:
+  name: Feng Chen
+  role: Ph.D. Student in Electrical Engineering
+  affiliation: Colorado State University
+  location: Fort Collins, CO
+  photo: /assets/img/profile.jpg
+  email: feng.chen@colostate.edu
+  cv: "https://drive.google.com/file/d/1imMovq-6I1gD6rmsPWlTRE9RB4SaKUDd/view?usp=sharing"
+  scholar: "https://scholar.google.com/citations?user=T9eHTtkAAAAJ&hl=en"
+  github: "https://github.com/fengchen1999"
+
+# Shown as a highlighted line on the homepage. Leave empty to hide it. Example:
+# availability: "I am looking for research internships for Summer 2027."
+availability: ""
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: mathjax
+permalink: /blog/:year/:title/
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

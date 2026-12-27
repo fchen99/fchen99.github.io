@@ -1,0 +1,37 @@
+---
+layout: default
+---
+{% assign a = site.author %}
+<section class="intro">
+  <div class="intro-text">
+    <h1>{{ a.name }}</h1>
+    <p class="role">{{ a.role }}<br>{{ a.affiliation }}, {{ a.location }}</p>
+    <p>I work on optimization and machine learning for power systems, electric vehicles, and electricity markets. At Colorado State University I am part of the Grid Modernization Initiative, advised by Prof. Zongjie Wang.</p>
+    <p>My current project asks how transmission and distribution operators can coordinate when thousands of small energy resources join the market. I started my Ph.D. at the University of Connecticut, and before that studied mechanical engineering at South China University of Technology in Guangzhou, where I worked on planning EV charging networks.</p>
+    {% if site.availability and site.availability != "" %}<p class="availability">{{ site.availability }}</p>{% endif %}
+    <ul class="links">
+      <li><a href="{{ a.cv }}">CV</a></li>
+      <li><a href="mailto:{{ a.email }}">Email</a></li>
+      <li><a href="{{ a.scholar }}">Google Scholar</a></li>
+      <li><a href="{{ a.github }}">GitHub</a></li>
+    </ul>
+  </div>
+  <img class="portrait" src="{{ a.photo | relative_url }}" alt="Portrait of {{ a.name }}" width="440" height="550">
+</section>
+
+<section>
+  <h2>News</h2>
+  <dl class="news">
+    {% for n in site.data.news limit: 6 %}
+    <div><dt>{{ n.date }}</dt><dd>{{ n.text | markdownify | remove: "<p>" | remove: "</p>" }}</dd></div>
+    {% endfor %}
+  </dl>
+</section>
+
+<section>
+  <h2>Featured publications</h2>
+  <ul class="pubs">
+    {% for p in site.data.publications %}{% if p.featured %}{% include publication.html pub=p summary=true %}{% endif %}{% endfor %}
+  </ul>
+  <p><a href="{{ '/publications/' | relative_url }}">All publications</a></p>
+</section>

@@ -1,0 +1,16 @@
+---
+layout: page
+title: Publications
+permalink: /publications/
+description: Journal articles, conference papers, and preprints by Feng Chen.
+---
+<p>Also on <a href="{{ site.author.scholar }}">Google Scholar</a>.</p>
+{% assign years = site.data.publications | map: "year" | uniq %}
+{% for y in years %}
+<section class="year">
+  <h2>{{ y }}</h2>
+  <ul class="pubs">
+    {% for p in site.data.publications %}{% if p.year == y %}{% include publication.html pub=p %}{% endif %}{% endfor %}
+  </ul>
+</section>
+{% endfor %}
