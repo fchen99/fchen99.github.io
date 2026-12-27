@@ -22,13 +22,17 @@ $$
 $$
 
 $$
+\begin{equation}
 \text{s.t. } \sum_{j \in J} a_j\lambda_j \geq b
 \label{eq:2}
+\end{equation}
 $$
 
 $$
+\begin{equation}
 \label{eq:3}
 \lambda_j \geq 0, ~~ j \in J
+\end{equation}
 $$
 
 其拉格朗日形式：
@@ -45,8 +49,10 @@ $$
 当 $$\vert J\vert $$ 很大时，计算成本过高，此时考虑列生产方法。令子集 $$J^{'} \subseteq J$$ ，此时称 $$MP$$ 为限制性主问题（$$RMP$$），对其求解得到 $$\rm{\lambda}$$ 和 $$\rm{\pi}$$ ，并且获得 $$MP$$ 的一个上界 $$\overline{z}$$ 。定义 $$a_j,~~j \in J$$ 构成集合 $$\mathcal{A}$$，求解子问题：
 
 $$
+\begin{equation}
 \label{eq:4}
 \overline{c}^*:= \min \{ c_j - \pi a_j ~~ | ~~ a_j \in \mathcal{A} \}
+\end{equation}
 $$
 
 如果 $$\overline{c}^* \geq 0$$ ，则 $$RMP$$ 的解即为 $$MP$$ 的解，求解完成。否则，将 $$\overline{c}^*$$ 所代表 $$j$$ 加入 $$J^{'}$$，即 $$J^{'} = j \bigcup J^{'}$$ ，进行下一轮的求解。这是一种启发式手段，即将投资收益最高的入基变量加入 $$RMP$$ 中。我们可以通过人工给定，启发式，预求解（"热启动"）的方式对问题进行初始化，即确定 $$J^{'}$$。
