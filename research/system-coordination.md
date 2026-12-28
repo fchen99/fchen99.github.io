@@ -1,5 +1,6 @@
 ---
 layout: research
+published: false
 title: System coordination
 section: Research
 topic: coordination

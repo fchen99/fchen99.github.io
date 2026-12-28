@@ -38,11 +38,15 @@ nav.subnav { gap: .25rem 1.6rem; border-bottom: 1px solid var(--line); margin-bo
 .site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; padding-top: 1.25rem; padding-bottom: 1.25rem; }
 
 .intro { display: grid; grid-template-columns: 1fr 13.75rem; gap: 3rem; align-items: start; }
-.intro h1 { margin-bottom: .35rem; }
-.role { color: var(--muted); margin-bottom: 1.4rem; }
+.intro h1 { margin-bottom: .8rem; }
 .portrait { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px; background: var(--soft); }
 .links { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; padding: 0; margin: 1.4rem 0 0; font-weight: 600; }
-.availability { background: var(--soft); padding: .75rem 1rem; border-radius: 4px; }
+
+.icon { flex: none; color: var(--accent); }
+.focus { list-style: none; padding: 0; margin: 0; }
+.focus li { display: flex; gap: 1rem; margin-bottom: 1rem; }
+.focus p { margin: 0; }
+.focus .icon { width: 2.1rem; height: 2.1rem; padding: .4rem; margin-top: .1rem; background: var(--soft); border-radius: 5px; }
 
 .news { margin: 0; }
 .news div { display: grid; grid-template-columns: 6rem 1fr; gap: 1rem; padding: .35rem 0; }
@@ -56,6 +60,8 @@ nav.subnav { gap: .25rem 1.6rem; border-bottom: 1px solid var(--line); margin-bo
 .pub-authors, .pub-venue, .pub-links { font-size: .975rem; }
 .pub-venue { color: var(--muted); }
 .pub .pub-summary { margin-top: .35rem; max-width: 44rem; }
+.with-figures .pub { display: grid; grid-template-columns: 13rem 1fr; gap: 1.5rem; align-items: start; margin-bottom: 2rem; }
+.pub-figure { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 4px; margin-top: .25rem; }
 .year { display: grid; grid-template-columns: 5rem 1fr; gap: 1rem; border-top: 1px solid var(--line); padding-top: 1.5rem; margin-top: 1rem; }
 .year h2 { margin: 0; }
 
@@ -82,6 +88,8 @@ th, td { border-bottom: 1px solid var(--line); padding: .4rem .8rem; text-align:
   nav a { font-size: .95rem; }
   .intro { grid-template-columns: 1fr; gap: 1.5rem; }
   .portrait { width: 9rem; grid-row: 1; }
+  .with-figures .pub { grid-template-columns: 1fr; gap: .75rem; }
+  .pub-figure { max-width: 20rem; }
   .year { grid-template-columns: 1fr; gap: .5rem; }
   .news div { grid-template-columns: 1fr; gap: 0; padding: .5rem 0; }
 }

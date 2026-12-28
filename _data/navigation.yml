@@ -1,4 +1,6 @@
 - { title: About, url: / }
-- { title: Research, url: /research/ }
+# Research is hidden for now. To bring it back, uncomment the next line and
+# delete `published: false` from each file in research/.
+# - { title: Research, url: /research/ }
 - { title: Publications, url: /publications/ }
 - { title: Blog, url: /blog/ }

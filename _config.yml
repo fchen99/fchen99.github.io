@@ -19,9 +19,8 @@ author:
   github: "https://github.com/fengchen1999"
   linkedin: "https://www.linkedin.com/in/feng-chen-820901283/"
 
-# Shown as a highlighted line on the homepage. Leave empty to hide it. Example:
-# availability: "I am looking for research internships for Summer 2027."
-availability: ""
+# Shown in the homepage introduction. Accepts Markdown. Set to "" to hide it.
+availability: "I am **looking for a Summer 2027 internship** in optimization, power systems, or electricity markets."
 
 markdown: kramdown
 kramdown:

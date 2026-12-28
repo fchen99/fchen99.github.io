@@ -1,5 +1,6 @@
 ---
 layout: research
+published: false
 title: Decentralized control
 section: Research
 topic: decentralized

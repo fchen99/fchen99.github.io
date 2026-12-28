@@ -1,8 +1,11 @@
 {% assign p = include.pub %}
 <li class="pub">
+  {% if include.figure and p.figure %}<img class="pub-figure" src="{{ p.figure | relative_url }}" alt="{{ p.figure_alt | escape }}" width="480" height="320" loading="lazy">{% endif %}
+  <div>
   <p class="pub-title">{% if p.doi %}<a href="https://doi.org/{{ p.doi }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</p>
   <p class="pub-authors">{{ p.authors | replace: "Feng Chen", "<strong>Feng Chen</strong>" }}</p>
   <p class="pub-venue"><em>{{ p.venue }}</em>{% if p.details %}, {{ p.details }}{% endif %}, {{ p.year }}</p>
   {% if include.summary and p.summary %}<p class="pub-summary">{{ p.summary }}</p>{% endif %}
   {% if p.code %}<p class="pub-links"><a href="{{ p.code }}">Code</a></p>{% endif %}
+  </div>
 </li>

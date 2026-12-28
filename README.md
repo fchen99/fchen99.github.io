@@ -7,9 +7,11 @@ Personal website of Feng Chen. GitHub Pages rebuilds it about a minute after eac
 | Photo | Replace `assets/img/profile.jpg` (portrait, 4:5 works best) |
 | CV link, email, job title, "looking for" line | `_config.yml` |
 | Homepage introduction | `index.html` |
+| Research focus on the homepage | `_data/focus.yml` |
+| Figures beside featured papers | `figure` in `_data/publications.yml`, images in `assets/img/papers/` |
 | News | `_data/news.yml` |
 | Publications (`featured: true` shows one on the homepage) | `_data/publications.yml` |
-| Research overview and topic pages | `research/` |
+| Research pages (hidden, see `_data/navigation.yml`) | `research/` |
 | Research sub-menu and topic summaries | `_data/research.yml` |
 | Which papers a research page lists | `topics` in `_data/publications.yml` |
 | Slides on the blog page | `_data/reports.yml` |

@@ -5,10 +5,9 @@ layout: default
 <section class="intro">
   <div class="intro-text">
     <h1>{{ a.name }}</h1>
-    <p class="role">{{ a.role }}<br>{{ a.affiliation }}, {{ a.location }}</p>
-    <p>I work on optimization and machine learning for power systems, electric vehicles, and electricity markets. At Colorado State University I am part of the Grid Modernization Initiative, advised by Prof. Zongjie Wang.</p>
-    <p>My current project asks how transmission and distribution operators can coordinate when thousands of small energy resources join the market. I started my Ph.D. at the University of Connecticut, and before that studied mechanical engineering at South China University of Technology in Guangzhou, where I worked on planning EV charging networks.</p>
-    {% if site.availability and site.availability != "" %}<p class="availability">{{ site.availability }}</p>{% endif %}
+    <p>I am a Ph.D. student in Electrical Engineering at Colorado State University, advised by Prof. Zongjie Wang. I build optimization and machine learning methods for power systems, so that grids, electric vehicles, and electricity markets work well even when demand, weather, and equipment are uncertain.</p>
+    <p>Previously, I was a Research Aide at Argonne National Laboratory (Summer 2026), where I developed dynamic operating envelopes, which set how much power groups of distributed energy resources can safely inject or draw. I was also a research intern at the <a href="https://www.sribd.cn/en">Shenzhen Research Institute of Big Data</a> (Summer 2023). I received my master's degree in Mechanical Engineering and my bachelor's degree in Mechatronic Engineering from South China University of Technology.</p>
+    {% if site.availability and site.availability != "" %}<p>{{ site.availability | markdownify | remove: "<p>" | remove: "</p>" }}</p>{% endif %}
     <ul class="links">
       <li><a href="{{ a.cv }}">CV</a></li>
       <li><a href="mailto:{{ a.email }}">Email</a></li>
@@ -18,6 +17,18 @@ layout: default
     </ul>
   </div>
   <img class="portrait" src="{{ a.photo | relative_url }}" alt="Portrait of {{ a.name }}" width="440" height="550">
+</section>
+
+<section>
+  <h2>Research focus</h2>
+  <ul class="focus">
+    {% for f in site.data.focus %}
+    <li>
+      {% include icon.html name=f.icon %}
+      <p><strong>{{ f.title }}</strong>: {{ f.text | markdownify | remove: "<p>" | remove: "</p>" | strip }} [{% for p in f.papers %}{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}]</p>
+    </li>
+    {% endfor %}
+  </ul>
 </section>
 
 <section>
@@ -31,8 +42,8 @@ layout: default
 
 <section>
   <h2>Featured publications</h2>
-  <ul class="pubs">
-    {% for p in site.data.publications %}{% if p.featured %}{% include publication.html pub=p summary=true %}{% endif %}{% endfor %}
+  <ul class="pubs with-figures">
+    {% for p in site.data.publications %}{% if p.featured %}{% include publication.html pub=p summary=true figure=true %}{% endif %}{% endfor %}
   </ul>
   <p><a href="{{ '/publications/' | relative_url }}">All publications</a></p>
 </section>
