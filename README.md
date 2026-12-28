@@ -5,7 +5,7 @@ Personal website of Feng Chen. GitHub Pages rebuilds it about a minute after eac
 | To change | Edit |
 | --- | --- |
 | Photo | Replace `assets/img/profile.jpg` (portrait, 4:5 works best) |
-| CV | Replace `assets/cv/Feng_Chen_CV.pdf` (keep the file name) |
+| CV link | `cv` in `_config.yml` |
 | Email, links, job title, "looking for" line | `_config.yml` |
 | Homepage introduction | `index.html` |
 | Research focus on the homepage | `_data/focus.yml` |
