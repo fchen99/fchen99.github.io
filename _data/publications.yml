@@ -3,6 +3,15 @@
 # topics: uncertainty | coordination | decentralized. Lists the paper on that research page.
 # figure: image shown beside a featured paper (3:2 works best); figure_alt describes it.
 # summary: shown on the homepage and research pages.
+- title: "Facet-Offset Polytope Expansion for Dynamic Operating Envelopes of Aggregated Distribution Grid Resources"
+  authors: "Feng Chen, Kumar Jhala, Kiran Kumar Challa, Zongjie Wang"
+  venue: IEEE PES Grid Edge Technologies Conference & Exposition (Grid Edge)
+  details: to appear
+  year: 2027
+  type: conference
+  topics: [coordination]
+  summary: "Finds how much power groups of distributed resources can safely inject or draw in three-phase unbalanced distribution systems."
+
 - title: "Bi-Level Transmission and Distribution Coordination for Extreme-Event Resilience With VER/DER Integration and Network Reconfiguration"
   authors: "Moses Amoasi Acquah, Zongjie Wang, Feng Chen"
   venue: Research Square

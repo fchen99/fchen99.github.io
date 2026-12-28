@@ -38,7 +38,7 @@
         {% for item in site.data.navigation %}
         <a href="{{ item.url | relative_url }}"{% if page.url == item.url or page.section == item.title %} aria-current="page"{% endif %}>{{ item.title }}</a>
         {% endfor %}
-        <a href="{{ site.author.cv }}">CV</a>
+        <a href="{{ site.author.cv | relative_url }}">CV</a>
       </nav>
     </div>
   </header>

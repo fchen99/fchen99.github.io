@@ -13,6 +13,7 @@
   icon: network
   text: frameworks that let transmission and distribution operators work together as small energy resources join the market, using robust optimization and constraint learning.
   papers:
+    - { name: "Grid Edge 2027" }
     - { name: "Preprint 2026", url: "https://doi.org/10.21203/rs.3.rs-11252204/v1" }
     - { name: "working paper on TSO-DSO coordination" }
 - title: Decentralized control
