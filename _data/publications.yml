@@ -1,5 +1,7 @@
 # Newest first. type: journal | conference | preprint
-# featured: true puts a paper on the homepage (with its summary).
+# featured: true puts a paper on the homepage.
+# topics: uncertainty | coordination | decentralized. Lists the paper on that research page.
+# summary: shown on the homepage and research pages.
 - title: "Bi-Level Transmission and Distribution Coordination for Extreme-Event Resilience With VER/DER Integration and Network Reconfiguration"
   authors: "Moses Amoasi Acquah, Zongjie Wang, Feng Chen"
   venue: Research Square
@@ -7,6 +9,8 @@
   year: 2026
   type: preprint
   doi: 10.21203/rs.3.rs-11252204/v1
+  topics: [coordination]
+  summary: "Chooses and dispatches resources at both grid levels, then reconfigures the distribution network after a fault to restore the most load."
 
 - title: "Climate-Informed, Risk Assessment and Optimal Vegetation Management for Enhancing Power Grid Resilience"
   authors: "Moses Acquah, Feng Chen, Zongjie Wang, Anna Scaglione"
@@ -14,6 +18,8 @@
   year: 2026
   type: conference
   doi: 10.1109/pesgm58988.2026.11693082
+  topics: [uncertainty]
+  summary: "Combines LiDAR tree data with wind-driven failure probabilities to pick the most valuable mitigation work within a budget."
 
 - title: "Decentralized Optimization for Effective Coordination of Transmission and Distribution Systems with Dynamic DER Aggregation"
   authors: "Niranjan Raghunathan, Zongjie Wang, Feng Chen, Bing Yan"
@@ -21,6 +27,7 @@
   year: 2026
   type: journal
   doi: 10.1038/s41598-026-39014-4
+  topics: [coordination, decentralized]
   featured: true
   summary: "Aggregates DER market offers into networks of virtual power plants so transmission and distribution operators can coordinate dispatch, tested on systems of up to 300 buses."
 
@@ -31,6 +38,8 @@
   year: 2025
   type: conference
   doi: 10.1109/naps66256.2025.11272401
+  topics: [uncertainty]
+  summary: "Positions mobile storage before a storm and pays private EVs to help restore load afterwards, using chance constraints."
 
 - title: "Enhancing Grid Resilience Through Stochastic Planning of EV Charging Station Networks"
   authors: "Feng Chen, Zongjie Wang"
@@ -39,6 +48,7 @@
   year: 2025
   type: conference
   doi: 10.1109/pesgm52009.2025.11225790
+  topics: [uncertainty]
   featured: true
   summary: "Plans charging stations with outages in mind, so that parked EVs can discharge to restore load after extreme events."
 
@@ -63,6 +73,7 @@
   year: 2024
   type: journal
   doi: 10.1109/tte.2023.3332329
+  topics: [uncertainty]
   featured: true
   summary: "A robust model for siting charging stations when demand is uncertain and stations themselves can fail."
 
@@ -73,6 +84,8 @@
   year: 2023
   type: conference
   doi: 10.1109/iecon51785.2023.10311941
+  topics: [uncertainty]
+  summary: "Simulates charging demand from the bottom up, with user behavior, temperature, and road congestion."
   code: https://github.com/fengchen1999/Charging_demand_simulation_STEP-TV
 
 - title: "Multistage and Dynamic Layout Optimization for Electric Vehicle Charging Stations Based on the Behavior Analysis of Travelers"

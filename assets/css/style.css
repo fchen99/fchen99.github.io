@@ -21,7 +21,7 @@ h1 { font-size: 2.25rem; margin: 0 0 1rem; }
 h2 { font-size: 1.45rem; margin: 3rem 0 .9rem; }
 h3 { font-size: 1.1rem; margin: 1.75rem 0 .5rem; }
 p { margin: 0 0 1rem; }
-main > p, main > ul, main > section > p { max-width: 44rem; }
+main > p, main > section > p { max-width: 44rem; }
 
 .site-header { border-bottom: 1px solid var(--line); }
 .site-header .wrap { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .25rem 2rem; padding-top: 1rem; padding-bottom: 1rem; }
@@ -30,6 +30,10 @@ nav { display: flex; flex-wrap: wrap; gap: .25rem 1.4rem; }
 nav a { color: var(--muted); text-decoration: none; padding: .25rem 0; font-size: 1rem; }
 nav a:hover { color: var(--accent); }
 nav a[aria-current] { color: var(--text); box-shadow: 0 2px 0 var(--accent); }
+nav.subnav { gap: .25rem 1.6rem; border-bottom: 1px solid var(--line); margin-bottom: 2rem; }
+.subnav a { padding: .4rem 0 .6rem; }
+.subnav a[aria-current] { box-shadow: 0 1px 0 var(--accent), 0 2px 0 var(--accent); }
+.topic-title { margin-top: 0; font-size: 1.7rem; }
 .site-footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
 .site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; padding-top: 1.25rem; padding-bottom: 1.25rem; }
 

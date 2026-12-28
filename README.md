@@ -9,7 +9,9 @@ Personal website of Feng Chen. GitHub Pages rebuilds it about a minute after eac
 | Homepage introduction | `index.html` |
 | News | `_data/news.yml` |
 | Publications (`featured: true` shows one on the homepage) | `_data/publications.yml` |
-| Research page | `research.md` |
+| Research overview and topic pages | `research/` |
+| Research sub-menu and topic summaries | `_data/research.yml` |
+| Which papers a research page lists | `topics` in `_data/publications.yml` |
 | Slides on the blog page | `_data/reports.yml` |
 | Colors and fonts | `assets/css/style.css` |
 

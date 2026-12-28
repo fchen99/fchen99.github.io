@@ -1,0 +1,15 @@
+# Research sub-menu. `topic` matches the `topics` tags in publications.yml.
+- title: Overview
+  url: /research/
+- title: Optimization under uncertainty
+  url: /research/optimization-under-uncertainty/
+  topic: uncertainty
+  summary: Planning charging stations, mobile storage, and vegetation work when demand, weather, and failures cannot be predicted.
+- title: System coordination
+  url: /research/system-coordination/
+  topic: coordination
+  summary: Helping transmission and distribution operators work together as small energy resources join the market.
+- title: Decentralized control
+  url: /research/decentralized-control/
+  topic: decentralized
+  summary: Letting each operator solve its own problem while the whole system still reaches a good dispatch.

@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<h1>Research</h1>
+<nav class="subnav" aria-label="Research topics">
+  {% for r in site.data.research %}
+  <a href="{{ r.url | relative_url }}"{% if page.url == r.url %} aria-current="page"{% endif %}>{{ r.title }}</a>
+  {% endfor %}
+</nav>
+{% if page.topic %}<h2 class="topic-title">{{ page.title }}</h2>{% endif %}
+{{ content }}
+{% if page.topic %}
+<h3>Papers</h3>
+<ul class="pubs">
+  {% for p in site.data.publications %}{% if p.topics contains page.topic %}{% include publication.html pub=p summary=true %}{% endif %}{% endfor %}
+</ul>
+{% endif %}
