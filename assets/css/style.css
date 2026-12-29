@@ -43,10 +43,6 @@ nav.subnav { gap: .25rem 1.6rem; border-bottom: 1px solid var(--line); margin-bo
 .links { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; padding: 0; margin: 1.4rem 0 0; font-weight: 600; }
 
 .icon { flex: none; color: var(--accent); }
-.focus { list-style: none; padding: 0; margin: 0; }
-.focus li { display: flex; gap: 1rem; margin-bottom: 1rem; }
-.focus p { margin: 0; }
-.focus .icon { width: 2.1rem; height: 2.1rem; padding: .4rem; margin-top: .1rem; background: var(--soft); border-radius: 5px; }
 
 .news { margin: 0; }
 .news div { display: grid; grid-template-columns: 6rem 1fr; gap: 1rem; padding: .35rem 0; }

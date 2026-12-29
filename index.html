@@ -5,8 +5,8 @@ layout: default
 <section class="intro">
   <div class="intro-text">
     <h1>{{ a.name }}</h1>
-    <p>I am a Ph.D. student in Electrical Engineering at Colorado State University, advised by Prof. Zongjie Wang. I received my master's degree in Mechanical Engineering and my bachelor's degree in Mechatronic Engineering from South China University of Technology. I have summer internship experience at <strong>Argonne National Laboratory</strong> (2026) and the Shenzhen Research Institute of Big Data (2023), as well as project collaboration experience with <strong>ISO New England (ISO-NE)</strong>.</p>
-    <p>I am interested in developing optimization and machine learning methods for practical, challenging problems in power systems. I focus especially on the gap between models and physical systems, uncertainty, subsystem coordination, high-performance computing (HPC), and scalability. My research spans infrastructure planning, resilience, electricity markets, and data centers.</p>
+    <p>I am a Ph.D. student in Electrical Engineering at Colorado State University, advised by Prof. Zongjie Wang. I received my master's degree in Mechanical Engineering and my bachelor's degree in Mechatronic Engineering from South China University of Technology. My experience includes summer internships at <strong>Argonne National Laboratory</strong> (2026) and the Shenzhen Research Institute of Big Data (2023), as well as research collaboration with <strong>ISO New England (ISO-NE)</strong>.</p>
+    <p>I am interested in developing optimization and machine learning methods for practical, challenging problems in power systems. I focus especially on uncertainty, nonlinearity, subsystem coordination, high-performance computing (HPC), and algorithm scalability. My research spans infrastructure planning, resilience, electricity markets, and data centers.</p>
     {% if site.availability and site.availability != "" %}<p>{{ site.availability | markdownify | remove: "<p>" | remove: "</p>" }}</p>{% endif %}
     <ul class="links">
       <li><a href="{{ a.cv | relative_url }}">CV</a></li>
@@ -17,18 +17,6 @@ layout: default
     </ul>
   </div>
   <img class="portrait" src="{{ a.photo | relative_url }}" alt="Portrait of {{ a.name }}" width="440" height="550">
-</section>
-
-<section>
-  <h2>Research focus</h2>
-  <ul class="focus">
-    {% for f in site.data.focus %}
-    <li>
-      {% include icon.html name=f.icon %}
-      <p><strong>{{ f.title }}</strong>: {{ f.text | markdownify | remove: "<p>" | remove: "</p>" | strip }} [{% for p in f.papers %}{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}]</p>
-    </li>
-    {% endfor %}
-  </ul>
 </section>
 
 <section>
@@ -47,7 +35,7 @@ layout: default
     <li>
       <div class="figures">
         {% if p.figures %}{% for f in p.figures %}
-        <a href="{{ f.src | relative_url }}"><picture>
+        <a href="{{ f.full | default: f.src | relative_url }}"><picture>
           {% if f.still %}<source media="(prefers-reduced-motion: reduce)" srcset="{{ f.still | relative_url }}">{% endif %}
           <img src="{{ f.src | relative_url }}" alt="{{ f.alt | escape }}" width="{{ f.width }}" height="{{ f.height }}" loading="lazy">
         </picture></a>
@@ -61,7 +49,7 @@ layout: default
         {% if p.text %}<p>{{ p.text }}</p>{% endif %}
         {% if p.points %}<ul class="points">{% for x in p.points %}<li>{{ x | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>{% endfor %}</ul>{% endif %}
         {% if p.note %}<p class="meta">{{ p.note }}</p>{% endif %}
-        {% for q in p.papers %}<p class="meta">{% if q.title %}<span class="paper">{% if q.url %}<a href="{{ q.url }}">{{ q.title }}</a>{% else %}{{ q.title }}{% endif %}</span><br><em>{{ q.name }}</em>{% elsif q.url %}<a href="{{ q.url }}">{{ q.name }}</a>{% else %}{{ q.name }}{% endif %}</p>{% endfor %}
+        {% for q in p.papers %}<p class="meta">{% if q.title %}<span class="paper">{% if q.url %}<a href="{{ q.url }}">{{ q.title }}</a>{% else %}{{ q.title }}{% endif %}</span><br>{% if q.authors %}{{ q.authors | replace: "Feng Chen", "<strong>Feng Chen</strong>" }}<br>{% endif %}<em>{{ q.name }}</em>{% elsif q.url %}<a href="{{ q.url }}">{{ q.name }}</a>{% else %}{{ q.name }}{% endif %}</p>{% endfor %}
       </div>
     </li>
     {% endfor %}

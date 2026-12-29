@@ -8,7 +8,6 @@ Personal website of Feng Chen. GitHub Pages rebuilds it about a minute after eac
 | CV link | `cv` in `_config.yml` |
 | Email, links, job title, "looking for" line | `_config.yml` |
 | Homepage introduction | `index.html` |
-| Research focus on the homepage | `_data/focus.yml` |
 | Featured projects on the homepage | `_data/projects.yml`, figures in `assets/img/projects/` |
 | News | `_data/news.yml` |
 | Publications | `_data/publications.yml` |
