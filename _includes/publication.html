@@ -1,8 +1,8 @@
 {% assign p = include.pub %}
 <li class="pub">
-  <p class="pub-title">{% if p.doi %}<a href="https://doi.org/{{ p.doi }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</p>
+  <p class="pub-title">{% if p.doi %}<a href="https://doi.org/{{ p.doi }}">{{ p.title }}</a>{% elsif p.arxiv %}<a href="https://arxiv.org/abs/{{ p.arxiv }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</p>
   <p class="pub-authors">{{ p.authors | replace: "Feng Chen", "<strong>Feng Chen</strong>" }}</p>
-  <p class="pub-venue"><em>{{ p.venue }}</em>{% if p.details %}, {{ p.details }}{% endif %}, {{ p.year }}</p>
+  <p class="pub-venue">{% if p.status %}{{ p.status }} {% endif %}<em>{{ p.venue }}</em>{% if p.details %}, {{ p.details }}{% endif %}, {{ p.year }}</p>
   {% if include.summary and p.summary %}<p class="pub-summary">{{ p.summary }}</p>{% endif %}
-  {% if p.code %}<p class="pub-links"><a href="{{ p.code }}">Code</a></p>{% endif %}
+  {% if p.arxiv or p.code %}<p class="pub-links">{% if p.arxiv %}<a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv</a>{% endif %}{% if p.arxiv and p.code %} · {% endif %}{% if p.code %}<a href="{{ p.code }}">Code</a>{% endif %}</p>{% endif %}
 </li>

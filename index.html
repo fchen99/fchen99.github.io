@@ -45,11 +45,22 @@ layout: default
   <ul class="projects">
     {% for p in site.data.projects %}
     <li>
-      <img src="{{ p.figure | relative_url }}" alt="{{ p.figure_alt | escape }}" width="480" height="320" loading="lazy">
+      <div class="figures">
+        {% if p.figures %}{% for f in p.figures %}
+        <a href="{{ f.src | relative_url }}"><picture>
+          {% if f.still %}<source media="(prefers-reduced-motion: reduce)" srcset="{{ f.still | relative_url }}">{% endif %}
+          <img src="{{ f.src | relative_url }}" alt="{{ f.alt | escape }}" width="{{ f.width }}" height="{{ f.height }}" loading="lazy">
+        </picture></a>
+        {% endfor %}{% else %}
+        <img src="{{ p.figure | relative_url }}" alt="{{ p.figure_alt | escape }}" width="480" height="320" loading="lazy">
+        {% endif %}
+      </div>
       <div>
         <h3>{{ p.title }}</h3>
-        <p>{{ p.text }}</p>
-        {% if p.note or p.papers %}<p class="meta">{{ p.note }}{% if p.note and p.papers %} · {% endif %}{% for q in p.papers %}{% if q.url %}<a href="{{ q.url }}">{{ q.name }}</a>{% else %}{{ q.name }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>{% endif %}
+        {% if p.text %}<p>{{ p.text }}</p>{% endif %}
+        {% if p.points %}<ul class="points">{% for x in p.points %}<li>{{ x | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>{% endfor %}</ul>{% endif %}
+        {% if p.note %}<p class="meta">{{ p.note }}</p>{% endif %}
+        {% for q in p.papers %}<p class="meta">{% if q.title %}<span class="paper">{% if q.url %}<a href="{{ q.url }}">{{ q.title }}</a>{% else %}{{ q.title }}{% endif %}</span><br><em>{{ q.name }}</em>{% elsif q.url %}<a href="{{ q.url }}">{{ q.name }}</a>{% else %}{{ q.name }}{% endif %}</p>{% endfor %}
       </div>
     </li>
     {% endfor %}

@@ -1,13 +1,20 @@
 # "Featured projects" on the homepage, in this order.
-# text: one short line. figure: 3:2 image; figure_alt describes it.
+# text: one short line, or points: a list (Markdown is fine).
+# figure + figure_alt: one 3:2 image, or figures: several, stacked. "still" replaces an
+#   animation for visitors who turned motion off. width/height are the image's own size.
 # papers (optional): name plus url. Without a url the name is plain text.
+#   Add title to show the full title on its own line.
 - title: Polytope-based dynamic operating envelopes for multiple DER aggregators
-  text: "Grid-safe injection and withdrawal limits for each aggregator in three-phase unbalanced distribution systems."
-  note: Argonne National Laboratory
-  figure: /assets/img/projects/operating-envelope.svg
-  figure_alt: "Schematic: a polytope expanding facet by facet inside the grid-safe region for two aggregators."
+  points:
+    - "**Envelope construction:** expand a polytope with fixed facet directions by monitoring vertex feasibility."
+    - "**Allocation:** design global-to-local and do-one-get-*n* mechanisms to allocate local envelopes to different DER aggregators."
+    - "**Applications:** electricity market participation under FERC Order 2222; hosting capacity of DERs and data centers."
+  figures:
+    - { src: /assets/img/projects/envelope-2d.gif, still: /assets/img/projects/envelope-2d-still.webp, width: 600, height: 400, alt: "Animation: a polytope scales up around its center until a trial step overshoots the feasible region." }
+    - { src: /assets/img/projects/envelope-3d.webp, still: /assets/img/projects/envelope-3d-still.webp, width: 600, height: 517, alt: "Animation: a rotating three-dimensional operating envelope among feasible and infeasible sample points." }
   papers:
-    - { name: "Grid Edge 2027 (to appear)" }
+    - { title: "Facet-Offset Polytope Expansion for Dynamic Operating Envelopes with Multiple Aggregators", name: "Submitted to IEEE Transactions on Smart Grid, 2026" }
+    - { title: "Facet-Offset Polytope Expansion for Dynamic Operating Envelopes of Aggregated Distribution Grid Resources", name: "IEEE PES Grid Edge 2027, to appear", url: "https://arxiv.org/abs/2611.22081" }
 
 - title: HPC-enhanced hedging for stochastic mixed-integer programming (SMIP)
   text: "Scenario subproblems solved in parallel and coordinated toward one shared decision."

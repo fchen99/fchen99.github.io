@@ -20,4 +20,4 @@
   icon: region
   text: "application in dynamic operating envelopes and hosting capacity for DERs and data centers."
   papers:
-    - { name: "Grid Edge 2027" }
+    - { name: "Grid Edge 2027", url: "https://arxiv.org/abs/2611.22081" }

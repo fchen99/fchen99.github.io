@@ -1,14 +1,49 @@
-# Newest first. type: journal | conference | preprint
+# Newest first. type: journal | conference | preprint | manuscript
+# arxiv (optional): the arXiv number. The title links to the doi, or to arXiv if there is no doi.
+# status (optional): words before the venue, e.g. "Submitted to". Delete the line once it is accepted.
 # topics: uncertainty | coordination | decentralized. Lists the paper on that research page.
 # summary: shown on the research pages (hidden for now).
 - title: "Facet-Offset Polytope Expansion for Dynamic Operating Envelopes of Aggregated Distribution Grid Resources"
-  authors: "Feng Chen, Kumar Jhala, Kiran Kumar Challa, Zongjie Wang"
+  authors: "Feng Chen, Kumarsinh Jhala, Kiran Kumar Challa, Zongjie Wang"
   venue: IEEE PES Grid Edge Technologies Conference & Exposition (Grid Edge)
   details: to appear
   year: 2027
+  arxiv: "2611.22081"
   type: conference
   topics: [coordination]
   summary: "Finds how much power groups of distributed resources can safely inject or draw in three-phase unbalanced distribution systems."
+
+- title: "Facet-Offset Polytope Expansion for Dynamic Operating Envelopes with Multiple Aggregators"
+  authors: "Feng Chen, Kumarsinh Jhala, Kiran Kumar Challa, Zongjie Wang"
+  status: Submitted to
+  venue: IEEE Transactions on Smart Grid
+  year: 2026
+  type: manuscript
+  topics: [coordination]
+
+- title: "Polytope-Based Dynamic Operating Envelopes for Market-Aware TSO-DSO-Aggregator Coordination"
+  authors: "Feng Chen, Zongjie Wang, Tongxin Zheng, Jinye Zhao"
+  status: Submitted to
+  venue: IEEE Transactions on Power Systems
+  year: 2026
+  type: manuscript
+  topics: [coordination]
+
+- title: "On Voltage Monotonicity and Its Role in Designing Policy Networks for Three-Phase Unbalanced Volt/Var Control"
+  authors: "Feng Chen, Zongjie Wang"
+  status: Submitted to
+  venue: IEEE Transactions on Power Systems
+  year: 2026
+  type: manuscript
+  topics: [decentralized]
+
+- title: "OPTIMUS: Optimization-Based Stochastic Integer Model for Resilient EV Charging Station Planning Utilizing HPC-Enabled Hedging Solutions"
+  authors: "Feng Chen, Zongjie Wang"
+  status: Under review at
+  venue: IEEE Transactions on Reliability
+  year: 2026
+  type: manuscript
+  topics: [uncertainty]
 
 - title: "Bi-Level Transmission and Distribution Coordination for Extreme-Event Resilience With VER/DER Integration and Network Reconfiguration"
   authors: "Moses Amoasi Acquah, Zongjie Wang, Feng Chen"
