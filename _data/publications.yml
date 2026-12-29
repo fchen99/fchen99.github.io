@@ -13,13 +13,6 @@
   topics: [coordination]
   summary: "Finds how much power groups of distributed resources can safely inject or draw in three-phase unbalanced distribution systems."
 
-- title: "Facet-Offset Polytope Expansion for Dynamic Operating Envelopes with Multiple Aggregators"
-  authors: "Feng Chen, Kumarsinh Jhala, Kiran Kumar Challa, Zongjie Wang"
-  venue: Under review
-  year: 2026
-  type: manuscript
-  topics: [coordination]
-
 - title: "Polytope-Based Dynamic Operating Envelopes for Market-Aware TSO-DSO-Aggregator Coordination"
   authors: "Feng Chen, Zongjie Wang, Tongxin Zheng, Jinye Zhao"
   venue: Under review
