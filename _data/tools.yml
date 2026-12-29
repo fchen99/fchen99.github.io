@@ -14,10 +14,12 @@
     - { name: UnitCommitment.jl, url: "https://github.com/ANL-CEEESA/UnitCommitment.jl", text: "Argonne's Julia/JuMP package for security-constrained unit commitment, with a standard data format and benchmark instances.", paper: { name: "machine learning for large-scale unit commitment", url: "https://arxiv.org/abs/1902.01697" } }
     - { name: mpi-sppy, url: "https://github.com/Pyomo/mpi-sppy", text: "Solves scenario-based stochastic programs in parallel on HPC, using progressive hedging and other decomposition methods." }
     - { name: gurobi-optimods, url: "https://github.com/Gurobi/gurobi-optimods", text: "Ready-to-use Python functions for common optimization tasks, each documented with its mathematical model. Uses the Gurobi solver." }
+    - { name: COPT (Cardinal Optimizer), url: "https://www.shanshu.ai/copt", text: "A commercial solver from Cardinal Operations (杉数科技) for linear, mixed-integer, conic, and nonlinear programming, with interfaces to Python, Julia, C++, and more." }
 - group: Foundation models and AI agents
   id: ai
   entries:
     - { name: GridFM, url: "https://gridfm.org", text: "A global collaboration building foundation models trained on power grid data, with open tools, datasets, and benchmarks." }
+    - { name: GridSFM, url: "https://github.com/microsoft/GridSFM", text: "Microsoft Research's small foundation model for fast AC optimal power flow, released with a data pipeline and pre-built grid datasets." }
     - { name: PowerAgent, url: "https://poweragent.seas.harvard.edu", text: "A Harvard-led community for agentic AI in power systems, with tools that let LLMs run power system software." }
 - group: GPU computing
   id: gpu

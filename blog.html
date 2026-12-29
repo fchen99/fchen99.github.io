@@ -2,9 +2,19 @@
 layout: page
 title: Blog
 permalink: /blog/
-description: Notes and slides on optimization, power systems, and reinforcement learning.
+description: Open-source tools, notes, and slides on optimization, power systems, and machine learning.
 ---
-<p>Notes I keep while learning, in English and Chinese, and slides from talks I have given.</p>
+<p>A list of open-source tools, notes I keep while learning (in English and Chinese), and slides from talks I have given.</p>
+<section>
+  <h2 id="tools">Open-source tools in optimization &amp; power systems</h2>
+  <p>Open-source tools speed up innovation, especially as AI agents, LLM harnesses, high-performance computing (HPC), and GPUs open new ways to model and solve problems. They are also a crossroads where researchers and engineers from operations research, machine learning, and power systems meet. Some commercial software also offers free academic licenses.</p>
+  <ul class="entries">
+    {% for g in site.data.tools %}
+    <li><a href="{{ '/blog/tools/' | relative_url }}#{{ g.id }}">{{ g.group }}</a><p class="tool-names">{% for t in g.entries %}{{ t.name }}{% unless forloop.last %}, {% endunless %}{% endfor %}</p></li>
+    {% endfor %}
+  </ul>
+  <p><a href="{{ '/blog/tools/' | relative_url }}">See the full list with descriptions</a></p>
+</section>
 <section>
   <h2>Posts</h2>
   <ul class="entries">
@@ -27,14 +37,4 @@ description: Notes and slides on optimization, power systems, and reinforcement 
     {% endfor %}
   </ul>
   {% endfor %}
-</section>
-<section>
-  <h2 id="tools">Open-source tools in optimization &amp; power systems</h2>
-  <p>Open-source tools speed up innovation, especially as AI agents, LLM harnesses, high-performance computing (HPC), and GPUs open new ways to model and solve problems. They are also a crossroads where researchers and engineers from operations research, machine learning, and power systems meet.</p>
-  <ul class="entries">
-    {% for g in site.data.tools %}
-    <li><a href="{{ '/blog/tools/' | relative_url }}#{{ g.id }}">{{ g.group }}</a><p class="tool-names">{% for t in g.entries %}{{ t.name }}{% unless forloop.last %}, {% endunless %}{% endfor %}</p></li>
-    {% endfor %}
-  </ul>
-  <p><a href="{{ '/blog/tools/' | relative_url }}">See the full list with descriptions</a></p>
 </section>
