@@ -51,6 +51,7 @@ layout: default
           {% if f.still %}<source media="(prefers-reduced-motion: reduce)" srcset="{{ f.still | relative_url }}">{% endif %}
           <img src="{{ f.src | relative_url }}" alt="{{ f.alt | escape }}" width="{{ f.width }}" height="{{ f.height }}" loading="lazy">
         </picture></a>
+        {% if f.caption %}<p class="meta">{{ f.caption }}</p>{% endif %}
         {% endfor %}{% else %}
         <img src="{{ p.figure | relative_url }}" alt="{{ p.figure_alt | escape }}" width="480" height="320" loading="lazy">
         {% endif %}

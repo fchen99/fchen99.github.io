@@ -2,6 +2,7 @@
 # text: one short line, or points: a list (Markdown is fine).
 # figure + figure_alt: one 3:2 image, or figures: several, stacked. "still" replaces an
 #   animation for visitors who turned motion off. width/height are the image's own size.
+#   caption (optional) goes under the image.
 # papers (optional): name plus url. Without a url the name is plain text.
 #   Add title to show the full title on its own line.
 - title: Polytope-based dynamic operating envelopes for multiple DER aggregators
@@ -17,9 +18,14 @@
     - { title: "Facet-Offset Polytope Expansion for Dynamic Operating Envelopes of Aggregated Distribution Grid Resources", name: "IEEE PES Grid Edge 2027, to appear", url: "https://arxiv.org/abs/2611.22081" }
 
 - title: HPC-enhanced hedging for stochastic mixed-integer programming (SMIP)
-  text: "Scenario subproblems solved in parallel and coordinated toward one shared decision."
-  figure: /assets/img/projects/hpc-hedging.svg
-  figure_alt: "Schematic: scenario subproblems running on parallel computing nodes and exchanging updates with a shared decision."
+  points:
+    - "**Parallel decomposition:** progressive hedging solves scenario subproblems in parallel on HPC."
+    - "**Tighter bounds:** Lagrangian cuts raise the lower bound, and a neighborhood search heuristic improves the upper bound."
+    - "**Application:** multi-scenario stochastic planning of EV charging stations with battery storage."
+  figures:
+    - { src: /assets/img/projects/hedging-bounds.svg, width: 1200, height: 699, caption: "Upper and lower bounds over time (click to enlarge)", alt: "Two charts of upper and lower bounds over time for 48 and 144 scenarios, comparing EF, PH, FWPH and FWPH-LC-NS." }
+  papers:
+    - { title: "OPTIMUS: Optimization-Based Stochastic Integer Model for Resilient EV Charging Station Planning Utilizing HPC-Enabled Hedging Solutions", name: "Under review at IEEE Transactions on Reliability, 2026" }
 
 - title: Reinforcement learning for Volt/Var control in three-phase unbalanced grids
   text: "Learned reactive power control for regulating voltage on all three phases."
