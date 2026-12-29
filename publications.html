@@ -4,13 +4,23 @@ title: Publications
 permalink: /publications/
 description: Journal articles, conference papers, preprints, and manuscripts under review by Feng Chen.
 ---
-<p>Also on <a href="{{ site.author.scholar }}">Google Scholar</a>.</p>
-{% assign years = site.data.publications | map: "year" | uniq %}
+<p>Go to <a href="{{ site.author.scholar }}">Google Scholar</a> for the full list of publications.</p>
+{% assign review = site.data.publications | where: "type", "manuscript" %}
+{% assign published = site.data.publications | where_exp: "p", "p.type != 'manuscript'" %}
+{% assign years = published | map: "year" | uniq %}
 {% for y in years %}
 <section class="year">
   <h2>{{ y }}</h2>
   <ul class="pubs">
-    {% for p in site.data.publications %}{% if p.year == y %}{% include publication.html pub=p %}{% endif %}{% endfor %}
+    {% for p in published %}{% if p.year == y %}{% include publication.html pub=p %}{% endif %}{% endfor %}
   </ul>
 </section>
 {% endfor %}
+{% if review.size > 0 %}
+<section class="year">
+  <h2>Under review</h2>
+  <ul class="pubs">
+    {% for p in review %}{% include publication.html pub=p hide_venue=true %}{% endfor %}
+  </ul>
+</section>
+{% endif %}

@@ -1,6 +1,7 @@
 # Newest first. type: journal | conference | preprint | manuscript
 # arxiv (optional): the arXiv number. The title links to the doi, or to arXiv if there is no doi.
-# For a paper under review, write "venue: Under review" and leave the journal out.
+# For a paper under review, use "type: manuscript" and "venue: Under review", and leave the journal out.
+# The Publications page lists these in their own section at the end.
 # topics: uncertainty | coordination | decentralized. Lists the paper on that research page.
 # summary: shown on the research pages (hidden for now).
 - title: "Facet-Offset Polytope Expansion for Dynamic Operating Envelopes of Aggregated Distribution Grid Resources"
