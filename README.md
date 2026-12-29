@@ -15,6 +15,7 @@ Personal website of Feng Chen. GitHub Pages rebuilds it about a minute after eac
 | Research sub-menu and topic summaries | `_data/research.yml` |
 | Which papers a research page lists | `topics` in `_data/publications.yml` |
 | Slides on the blog page | `_data/reports.yml` |
+| Open-source tools list | `_data/tools.yml` |
 | Colors and fonts | `assets/css/style.css` |
 
 ## Write a blog post

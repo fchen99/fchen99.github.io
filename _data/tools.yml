@@ -1,0 +1,32 @@
+# Listed on /blog/tools/. Each group needs a unique id (used in links).
+# paper (optional): name and url of a related paper.
+- group: Simulation and analysis
+  id: simulation
+  entries:
+    - { name: OpenDSS, url: "https://www.epri.com/pages/sa/opendss", text: "EPRI's distribution system simulator, built to study grid modernization and the integration of distributed energy resources." }
+    - { name: MATPOWER, url: "https://matpower.org", text: "Steady-state power flow and optimal power flow for MATLAB and GNU Octave." }
+    - { name: pandapower, url: "https://www.pandapower.org", text: "Power system modeling and analysis in Python, based on pandas and PYPOWER." }
+- group: Optimization
+  id: optimization
+  entries:
+    - { name: PowerModels.jl, url: "https://github.com/lanl-ansi/PowerModels.jl", text: "A Julia/JuMP package for power network optimization that makes it easy to compare formulations." }
+    - { name: PowerModelsITD.jl, url: "https://github.com/lanl-ansi/PowerModelsITD.jl", text: "Extends PowerModels.jl to optimize transmission and unbalanced distribution networks together." }
+    - { name: UnitCommitment.jl, url: "https://github.com/ANL-CEEESA/UnitCommitment.jl", text: "Argonne's Julia/JuMP package for security-constrained unit commitment, with a standard data format and benchmark instances.", paper: { name: "machine learning for large-scale unit commitment", url: "https://arxiv.org/abs/1902.01697" } }
+    - { name: mpi-sppy, url: "https://github.com/Pyomo/mpi-sppy", text: "Solves scenario-based stochastic programs in parallel on HPC, using progressive hedging and other decomposition methods." }
+    - { name: gurobi-optimods, url: "https://github.com/Gurobi/gurobi-optimods", text: "Ready-to-use Python functions for common optimization tasks, each documented with its mathematical model. Uses the Gurobi solver." }
+- group: Foundation models and AI agents
+  id: ai
+  entries:
+    - { name: GridFM, url: "https://gridfm.org", text: "A global collaboration building foundation models trained on power grid data, with open tools, datasets, and benchmarks." }
+    - { name: PowerAgent, url: "https://poweragent.seas.harvard.edu", text: "A Harvard-led community for agentic AI in power systems, with tools that let LLMs run power system software." }
+- group: GPU computing
+  id: gpu
+  entries:
+    - { name: NVIDIA cuOpt, url: "https://github.com/NVIDIA/cuopt", text: "A GPU-accelerated engine for linear, quadratic, and mixed-integer programming and vehicle routing." }
+    - { name: cuPDLP.jl, url: "https://github.com/jinwen-yang/cuPDLP.jl", text: "Research code in Julia that solves linear programs on NVIDIA GPUs with first-order methods." }
+    - { name: ExaModelsPower.jl, url: "https://github.com/madsuite-org/ExaModelsPower.jl", text: "Builds optimal power flow models in Julia that can be solved on CPUs and GPUs." }
+- group: Electromagnetic transient (EMT) models of data centers
+  id: emt
+  entries:
+    - { name: Dynamic Modeling of AI Data Center Load, url: "https://doi.org/10.5281/zenodo.21004139", text: "A PSCAD model of an AI data center with a double-conversion uninterruptible power supply (UPS), by Texas A&M University and ERCOT." }
+    - { name: Generic EMT Modeling of Data Center Load, url: "https://github.com/xingyuz-phd/Generic-EMT-Modeling-of-Data-Center-Load", text: "A modular PSCAD model from Dartmouth College covering IT equipment, UPS, and cooling, with converter models at three levels of detail." }

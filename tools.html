@@ -1,0 +1,22 @@
+---
+layout: page
+title: "Open-source tools in optimization & power systems"
+permalink: /blog/tools/
+section: Blog
+description: A curated list of open-source tools for simulation, optimization, AI, GPU computing, and EMT modeling in power systems.
+---
+<p>Open-source tools for research and engineering, grouped by what they do. Some run on commercial software, such as Gurobi or PSCAD. Check each project's license before you use it.</p>
+{% for g in site.data.tools %}
+<section>
+  <h2 id="{{ g.id }}">{{ g.group }}</h2>
+  <ul class="entries">
+    {% for t in g.entries %}
+    <li>
+      <a href="{{ t.url }}">{{ t.name }}</a>
+      <p>{{ t.text | escape }}{% if t.paper %} Related paper: <a href="{{ t.paper.url }}">{{ t.paper.name }}</a>.{% endif %}</p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}
+<p class="back"><a href="{{ '/blog/' | relative_url }}">Back to the blog</a></p>

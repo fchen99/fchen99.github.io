@@ -76,6 +76,7 @@ h2 small { font: 400 1rem var(--sans); color: var(--muted); }
 .entries p { margin: .1rem 0 1.1rem; max-width: 44rem; }
 .meta { color: var(--muted); font-size: .95rem; }
 .entries .meta { margin-left: .5rem; white-space: nowrap; }
+.entries .tool-names { color: var(--muted); font-size: .95rem; margin-bottom: 0; }
 
 .post { max-width: 46rem; }
 .post h1 { margin-bottom: .4rem; }
