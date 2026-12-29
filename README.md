@@ -9,9 +9,9 @@ Personal website of Feng Chen. GitHub Pages rebuilds it about a minute after eac
 | Email, links, job title, "looking for" line | `_config.yml` |
 | Homepage introduction | `index.html` |
 | Research focus on the homepage | `_data/focus.yml` |
-| Figures beside featured papers | `figure` in `_data/publications.yml`, images in `assets/img/papers/` |
+| Featured projects on the homepage | `_data/projects.yml`, figures in `assets/img/projects/` |
 | News | `_data/news.yml` |
-| Publications (`featured: true` shows one on the homepage) | `_data/publications.yml` |
+| Publications | `_data/publications.yml` |
 | Research pages (hidden, see `_data/navigation.yml`) | `research/` |
 | Research sub-menu and topic summaries | `_data/research.yml` |
 | Which papers a research page lists | `topics` in `_data/publications.yml` |

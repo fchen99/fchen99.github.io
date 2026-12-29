@@ -1,8 +1,6 @@
 # Newest first. type: journal | conference | preprint
-# featured: true puts a paper on the homepage.
 # topics: uncertainty | coordination | decentralized. Lists the paper on that research page.
-# figure: image shown beside a featured paper (3:2 works best); figure_alt describes it.
-# summary: shown on the homepage and research pages.
+# summary: shown on the research pages (hidden for now).
 - title: "Facet-Offset Polytope Expansion for Dynamic Operating Envelopes of Aggregated Distribution Grid Resources"
   authors: "Feng Chen, Kumar Jhala, Kiran Kumar Challa, Zongjie Wang"
   venue: IEEE PES Grid Edge Technologies Conference & Exposition (Grid Edge)
@@ -37,10 +35,7 @@
   year: 2026
   type: journal
   doi: 10.1038/s41598-026-39014-4
-  figure: /assets/img/papers/td-coordination.svg
-  figure_alt: "Schematic: a transmission network exchanging offers and dispatch with virtual power plants, each grouping resources along a distribution feeder."
   topics: [coordination, decentralized]
-  featured: true
   summary: "Aggregates DER market offers into networks of virtual power plants so transmission and distribution operators can coordinate dispatch, tested on systems of up to 300 buses."
 
 - title: "Enhancing Grid Resilience Through Pre-positioning and Private Resource Incentives"
@@ -60,10 +55,7 @@
   year: 2025
   type: conference
   doi: 10.1109/pesgm52009.2025.11225790
-  figure: /assets/img/papers/ev-resilience.svg
-  figure_alt: "Schematic: a feeder with a damaged line, where EVs at a charging station supply the homes that were cut off."
   topics: [uncertainty]
-  featured: true
   summary: "Plans charging stations with outages in mind, so that parked EVs can discharge to restore load after extreme events."
 
 - title: "Analyzing Socioeconomic Impacts on Energy Resource Allocation: A Demographic Assessment Framework"
@@ -87,10 +79,7 @@
   year: 2024
   type: journal
   doi: 10.1109/tte.2023.3332329
-  figure: /assets/img/papers/robust-charging.svg
-  figure_alt: "Schematic: charging stations linking a traffic network and a power network, with uncertain demand and one failed station."
   topics: [uncertainty]
-  featured: true
   summary: "A robust model for siting charging stations when demand is uncertain and stations themselves can fail."
 
 - title: "A Spatio-Temporal Simulation Model for Electric Vehicle Charging Demands Considering User and Battery Behaviors"

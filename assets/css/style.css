@@ -60,8 +60,12 @@ nav.subnav { gap: .25rem 1.6rem; border-bottom: 1px solid var(--line); margin-bo
 .pub-authors, .pub-venue, .pub-links { font-size: .975rem; }
 .pub-venue { color: var(--muted); }
 .pub .pub-summary { margin-top: .35rem; max-width: 44rem; }
-.with-figures .pub { display: grid; grid-template-columns: 13rem 1fr; gap: 1.5rem; align-items: start; margin-bottom: 2rem; }
-.pub-figure { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 4px; margin-top: .25rem; }
+h2 small { font: 400 1rem var(--sans); color: var(--muted); }
+.projects { list-style: none; padding: 0; margin: 0; }
+.projects li { display: grid; grid-template-columns: 13rem 1fr; gap: 1.5rem; align-items: center; margin-bottom: 1.75rem; }
+.projects img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 4px; }
+.projects h3 { font: 600 1.0625rem/1.45 var(--sans); text-wrap: pretty; margin: 0 0 .25rem; }
+.projects p { margin: 0 0 .15rem; }
 .year { display: grid; grid-template-columns: 5rem 1fr; gap: 1rem; border-top: 1px solid var(--line); padding-top: 1.5rem; margin-top: 1rem; }
 .year h2 { margin: 0; }
 
@@ -88,8 +92,8 @@ th, td { border-bottom: 1px solid var(--line); padding: .4rem .8rem; text-align:
   nav a { font-size: .95rem; }
   .intro { grid-template-columns: 1fr; gap: 1.5rem; }
   .portrait { width: 9rem; grid-row: 1; }
-  .with-figures .pub { grid-template-columns: 1fr; gap: .75rem; }
-  .pub-figure { max-width: 20rem; }
+  .projects li { grid-template-columns: 1fr; gap: .75rem; }
+  .projects img { max-width: 20rem; }
   .year { grid-template-columns: 1fr; gap: .5rem; }
   .news div { grid-template-columns: 1fr; gap: 0; padding: .5rem 0; }
 }

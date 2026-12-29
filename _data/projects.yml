@@ -1,0 +1,27 @@
+# "Featured projects" on the homepage, in this order.
+# text: one short line. figure: 3:2 image; figure_alt describes it.
+# papers (optional): name plus url. Without a url the name is plain text.
+- title: Polytope-based dynamic operating envelopes for multiple DER aggregators
+  text: "Grid-safe injection and withdrawal limits for each aggregator in three-phase unbalanced distribution systems."
+  note: Argonne National Laboratory
+  figure: /assets/img/projects/operating-envelope.svg
+  figure_alt: "Schematic: a polytope expanding facet by facet inside the grid-safe region for two aggregators."
+  papers:
+    - { name: "Grid Edge 2027 (to appear)" }
+
+- title: HPC-enhanced hedging for stochastic mixed-integer programming (SMIP)
+  text: "Scenario subproblems solved in parallel and coordinated toward one shared decision."
+  figure: /assets/img/projects/hpc-hedging.svg
+  figure_alt: "Schematic: scenario subproblems running on parallel computing nodes and exchanging updates with a shared decision."
+
+- title: Reinforcement learning for Volt/Var control in three-phase unbalanced grids
+  text: "Learned reactive power control for regulating voltage on all three phases."
+  figure: /assets/img/projects/rl-volt-var.svg
+  figure_alt: "Schematic: a learning agent sends reactive power actions to a three-phase grid and receives voltages and rewards."
+
+- title: Robust planning considering demand uncertainty and facility failures
+  text: "EV charging station planning in coupled traffic and power networks."
+  figure: /assets/img/projects/robust-charging.svg
+  figure_alt: "Schematic: charging stations linking a traffic network and a power network, with uncertain demand and one failed station."
+  papers:
+    - { name: "IEEE TTE 2024", url: "https://doi.org/10.1109/tte.2023.3332329" }
